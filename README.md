@@ -20,7 +20,7 @@
 
 Hey! I'm **Aldair Espinoza** — a Data Scientist and ML Engineer currently pursuing my **M.S. in Data Science at UC San Diego**, with a **MicroMaster in Statistics & Data Science from MITx** and a **B.S. in Computer Science** from Peru's National University of Engineering.
 
-I have **5+ years of experience** building end-to-end ML & AI systems across **finance, retail, and marketplace** domains — turning data into real business impact at companies like **Credicorp (Credicorp Holding, $13.6B market cap)**, **AB InBev ($117.7B)**, and **Bayer AG**.
+I have **5+ years of experience** building end-to-end ML & AI systems across **finance, retail, and marketplace** domains — turning data into real business impact at companies like **Credicorp (Credicorp Holding, $13.6B market cap)** and **AB InBev ($117.7B)**.
 
 I've led ML teams, shipped GenAI products, automated audit pipelines with LLMs, built computer vision systems at scale, and optimized marketplace revenues with predictive models.
 
@@ -45,7 +45,7 @@ When I'm not training models, I'm **playing or building games** 🎮 — game de
 
 | Project | Description | Status |
 |--------|-------------|--------|
-| 🔬 **AB Audit Library** | Open-source Python library for audit automation using ML — built from real-world experience automating 40K+ audit hours at a major bank | 🔧 In Progress |
+| 🔬 **AB Audit Library** | Open-source Python library for audit automation using ML — built from real-world experience automating 40K+ audit hours at a major bank | ✅ Shipped |
 | 🏦 **GenAI Audit Pipeline** | LLM + RAG + LangGraph agents for document verification & anomaly detection | ✅ Shipped |
 | 👁️ **Branch Compliance Vision** | YOLO + OpenCV for full-population monitoring across 320+ bank branches | ✅ Shipped |
 | 📈 **Marketplace Optimizer** | XGBoost on Azure + Spark for notification scheduling, +$210K revenue | ✅ Shipped |
